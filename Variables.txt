@@ -1,0 +1,3 @@
+TARGET_BASE = https://shadowscriptz.xyz/public_apis/simdetailsapi.php?number=
+TARGET_PATH = /databases/sim.php
+COPYRIGHT_HANDLE = @professor_ammar
